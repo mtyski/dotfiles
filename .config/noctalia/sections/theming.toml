@@ -17,7 +17,8 @@ builtin_ids = [
   "cava",
   "alacritty",
   "gtk3",
-  "gtk4"
+  "gtk4",
+  "luciole"
 ]
 community_ids = [
   "fzf",
